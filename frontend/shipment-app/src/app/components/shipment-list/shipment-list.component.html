@@ -1,0 +1,107 @@
+<div class="fullscreen-container">
+  <div class="header-section">
+    <img src="assets/logo.svg" alt="Hillebrand Gori" class="company-logo" />
+  </div>
+
+  <div class="toolbar">
+    <div class="filter-group">
+      <label for="modalitySelect">Filter:</label>
+      <select
+        id="modalitySelect"
+        class="filter-select"
+        [(ngModel)]="selectedModality"
+        (change)="onModalityChange()"
+      >
+        <option value="">All Modalities</option>
+        <option *ngFor="let modality of modalityOptions" [value]="modality">
+          {{ modality }}
+        </option>
+      </select>
+    </div>
+  </div>
+
+  <div class="table-section">
+    <!-- Loading -->
+    <div *ngIf="loading" class="loading">
+      <div class="spinner"></div>
+      <span>Loading...</span>
+    </div>
+
+    <!-- Error -->
+    <div *ngIf="error && !loading" class="error">
+      <p>{{ error }}</p>
+      <button class="retry-btn" (click)="loadShipments()">Retry</button>
+    </div>
+
+    <!-- Data Table -->
+    <div *ngIf="!loading && !error" class="datatable">
+      <table class="table" *ngIf="shipments.length > 0">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Main Modality</th>
+            <th>Origin</th>
+            <th>Destination</th>
+            <th>Reference</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let shipment of shipments" (click)="onShipmentClick(shipment)">
+            <td>{{ shipment.id }}</td>
+            <td>
+              <span class="badge" [attr.data-modality]="shipment.mainModality">
+                {{ shipment.mainModality }}
+              </span>
+            </td>
+            <td>{{ shipment.origin }}</td>
+            <td>{{ shipment.destination }}</td>
+            <td>{{ shipment.references.length ? shipment.references[0] : "N/A" }}</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- No Data -->
+      <div *ngIf="shipments.length === 0" class="no-data">
+        <p>No shipments found</p>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="!loading && !error && pagination.totalItems > 0" class="pagination">
+    <div class="pagination-info">
+      Showing {{ (pagination.currentPage - 1) * pagination.pageSize + 1 }}-{{ getEndRange() }} of {{ pagination.totalItems }}
+    </div>
+    
+    <div class="pagination-controls">
+      <button
+        class="page-btn nav-btn"
+        (click)="onPageChange(pagination.currentPage - 1)"
+        [disabled]="!pagination.hasPreviousPage"
+        title="Previous Page"
+      >
+        ‹
+      </button>
+
+      <div class="page-numbers">
+        <button
+          *ngFor="let page of getPaginationPages()"
+          class="page-btn"
+          [class.active]="page === pagination.currentPage"
+          (click)="onPageChange(page)"
+        >
+          {{ page }}
+        </button>
+      </div>
+
+      <button
+        class="page-btn nav-btn"
+        (click)="onPageChange(pagination.currentPage + 1)"
+        [disabled]="!pagination.hasNextPage"
+        title="Next Page"
+      >
+        ›
+      </button>
+    </div>
+  </div>
+
+</div>

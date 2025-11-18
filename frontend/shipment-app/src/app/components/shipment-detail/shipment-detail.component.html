@@ -1,0 +1,133 @@
+<div class="fullscreen-container">
+  <div class="header-section">
+    <img src="assets/logo.svg" alt="Hillebrand Gori" class="company-logo" />
+  </div>
+
+  <div class="toolbar">
+    <div class="breadcrumb-group">
+      <button class="back-btn" (click)="goBack()">‹ Back to Shipments</button>
+    </div>
+    <div class="title-group" *ngIf="shipment">
+      <h1>Shipment Details</h1>
+      <span class="shipment-id">ID: {{shipment.id}}</span>
+    </div>
+  </div>
+
+  <div class="content-section">
+    <!-- Loading State -->
+    <div *ngIf="loading" class="loading">
+      <div class="spinner"></div>
+      <span>Loading shipment details...</span>
+    </div>
+
+    <!-- Error State -->
+    <div *ngIf="error && !loading" class="error">
+      <p>{{error}}</p>
+      <button class="retry-btn" (click)="loadShipmentDetails()">Try Again</button>
+    </div>
+
+    <!-- Shipment Details -->
+    <div *ngIf="!loading && !error && shipment" class="shipment-details">
+        
+        <!-- Basic Information -->
+        <div class="info-section">
+          <h2>Basic Information</h2>
+          <div class="info-grid">
+            <div class="info-item">
+              <label>Shipment ID:</label>
+              <span>{{shipment.id}}</span>
+            </div>
+            <div class="info-item">
+              <label>Main Modality:</label>
+              <span class="badge badge-modality" [attr.data-modality]="shipment.mainModality">{{shipment.mainModality}}</span>
+            </div>
+            <div class="info-item">
+              <label>Status:</label>
+              <span class="badge badge-status" [class]="'status-' + shipment.status.toLowerCase().replace(' ', '-')">
+                {{shipment.status}}
+              </span>
+            </div>
+            <div class="info-item">
+              <label>Progress:</label>
+              <span>{{shipment.progress}}%</span>
+            </div>
+            <div class="info-item">
+              <label>On Time Status:</label>
+              <span class="badge badge-ontime" [class]="'ontime-' + shipment.onTimeStatus.toLowerCase()">
+                {{shipment.onTimeStatus}}
+              </span>
+            </div>
+            <div class="info-item">
+              <label>Ship From:</label>
+              <span>{{shipment.shipFromPartyName}}</span>
+            </div>
+            <div class="info-item">
+              <label>Ship To:</label>
+              <span>{{shipment.shipToPartyName}}</span>
+            </div>
+            <div class="info-item">
+              <label>Sold By:</label>
+              <span>{{shipment.soldBy}}</span>
+            </div>
+            <div class="info-item">
+              <label>Sold To:</label>
+              <span>{{shipment.soldTo}}</span>
+            </div>
+            <div class="info-item">
+              <label>Last Modified:</label>
+              <span>{{formatUnixTimestamp(shipment.modifiedTimeStamp)}}</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- References -->
+        <div class="info-section">
+          <h2>References</h2>
+          <div class="references">
+            <span *ngFor="let ref of shipment.references" class="reference-tag">
+              {{ref.reference}} ({{ref.role}})
+            </span>
+            <span *ngIf="shipment.references?.length === 0" class="no-data">
+              No references available
+            </span>
+          </div>
+        </div>
+
+        <!-- Dates Information -->
+        <div class="info-section">
+          <h2>Dates Information</h2>
+          <div class="info-grid">
+            <div class="info-item">
+              <label>Estimated Departure:</label>
+              <span>{{formatISODate(shipment.estimatedDepartureDate)}}</span>
+            </div>
+            <div class="info-item">
+              <label>Actual Departure:</label>
+              <span>{{formatISODate(shipment.actualDepartureDate)}}</span>
+            </div>
+            <div class="info-item">
+              <label>Departure Date:</label>
+              <span>{{formatISODate(shipment.departureDate)}}</span>
+            </div>
+            <div class="info-item">
+              <label>Estimated Arrival:</label>
+              <span>{{formatISODate(shipment.estimatedArrivalDate)}}</span>
+            </div>
+            <div class="info-item">
+              <label>Actual Arrival:</label>
+              <span>{{formatISODate(shipment.actualArrivalDate)}}</span>
+            </div>
+            <div class="info-item">
+              <label>Arrival Date:</label>
+              <span>{{formatISODate(shipment.arrivalDate)}}</span>
+            </div>
+            <div class="info-item">
+              <label>Ready Date:</label>
+              <span>{{formatISODate(shipment.readyDate)}}</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+  </div>
+</div>
