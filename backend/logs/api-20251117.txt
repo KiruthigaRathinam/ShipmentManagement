@@ -1,0 +1,587 @@
+2025-11-17 12:09:53.180 +05:30 [INF] Starting web application
+2025-11-17 12:09:53.498 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/index.html - null null
+2025-11-17 12:09:53.552 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-17 12:09:53.566 +05:30 [INF] Hosting environment: Development
+2025-11-17 12:09:53.566 +05:30 [INF] Content root path: C:\MyProject\ShipmentManagementApplication\backend
+2025-11-17 12:09:54.367 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/index.html - 200 null text/html;charset=utf-8 880.9181ms
+2025-11-17 12:09:54.375 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-17 12:09:54.383 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 7.3562ms
+2025-11-17 12:09:54.395 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_vs/browserLink - null null
+2025-11-17 12:09:54.464 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_vs/browserLink - 200 null text/javascript; charset=UTF-8 68.924ms
+2025-11-17 12:09:54.503 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - null null
+2025-11-17 12:09:54.516 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.9233ms
+2025-11-17 12:10:03.365 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10 - null null
+2025-11-17 12:10:03.372 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=10
+2025-11-17 12:10:03.380 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 12:10:03.406 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 12:10:07.282 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=10
+2025-11-17 12:10:09.617 +05:30 [INF] Requesting OAuth token from HillebrandGori API...
+2025-11-17 12:10:09.623 +05:30 [INF] Start processing HTTP request POST https://login.hillebrand.com/oauth2/aus95hq7r8iIqp14M0i7/v1/token
+2025-11-17 12:10:09.625 +05:30 [INF] Sending HTTP request POST https://login.hillebrand.com/oauth2/aus95hq7r8iIqp14M0i7/v1/token
+2025-11-17 12:10:10.848 +05:30 [INF] Received HTTP response headers after 1220.7823ms - 400
+2025-11-17 12:10:10.849 +05:30 [INF] End processing HTTP request after 1229.9587ms - 400
+2025-11-17 12:14:08.324 +05:30 [INF] Starting web application
+2025-11-17 12:14:08.635 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/index.html - null null
+2025-11-17 12:14:08.702 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-17 12:14:08.704 +05:30 [INF] Hosting environment: Development
+2025-11-17 12:14:08.704 +05:30 [INF] Content root path: C:\MyProject\ShipmentManagementApplication\backend
+2025-11-17 12:14:08.943 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-17 12:14:08.943 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_vs/browserLink - null null
+2025-11-17 12:14:08.944 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/index.html - 200 null text/html;charset=utf-8 294.7015ms
+2025-11-17 12:14:08.948 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 4.4999ms
+2025-11-17 12:14:09.039 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_vs/browserLink - 200 null text/javascript; charset=UTF-8 96.5941ms
+2025-11-17 12:14:09.084 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - null null
+2025-11-17 12:14:09.096 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.9892ms
+2025-11-17 12:14:16.730 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10 - null null
+2025-11-17 12:14:16.740 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=10
+2025-11-17 12:14:16.747 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 12:14:16.777 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 12:14:20.789 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=10
+2025-11-17 12:14:23.322 +05:30 [INF] Requesting OAuth token from HillebrandGori API...
+2025-11-17 12:14:23.327 +05:30 [INF] Start processing HTTP request POST https://login.hillebrand.com/oauth2/aus95hq7r8iIqp14M0i7/v1/token
+2025-11-17 12:14:23.329 +05:30 [INF] Sending HTTP request POST https://login.hillebrand.com/oauth2/aus95hq7r8iIqp14M0i7/v1/token
+2025-11-17 12:14:24.478 +05:30 [INF] Received HTTP response headers after 1147.2952ms - 400
+2025-11-17 12:14:24.479 +05:30 [INF] End processing HTTP request after 1154.384ms - 400
+2025-11-17 12:16:33.438 +05:30 [INF] Starting web application
+2025-11-17 12:16:33.743 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/index.html - null null
+2025-11-17 12:16:33.809 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-17 12:16:33.811 +05:30 [INF] Hosting environment: Development
+2025-11-17 12:16:33.812 +05:30 [INF] Content root path: C:\MyProject\ShipmentManagementApplication\backend
+2025-11-17 12:16:34.039 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-17 12:16:34.039 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_vs/browserLink - null null
+2025-11-17 12:16:34.040 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/index.html - 200 null text/html;charset=utf-8 306.1656ms
+2025-11-17 12:16:34.044 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 5.021ms
+2025-11-17 12:16:34.088 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_vs/browserLink - 200 null text/javascript; charset=UTF-8 48.9201ms
+2025-11-17 12:16:34.132 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - null null
+2025-11-17 12:16:34.143 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.3493ms
+2025-11-17 12:16:40.052 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10 - null null
+2025-11-17 12:16:40.062 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=10
+2025-11-17 12:16:40.070 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 12:16:40.100 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 12:16:42.278 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=10
+2025-11-17 12:16:44.365 +05:30 [INF] Requesting OAuth token from HillebrandGori API...
+2025-11-17 12:16:44.371 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 12:16:44.372 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 12:16:46.773 +05:30 [INF] Received HTTP response headers after 2397.6769ms - 200
+2025-11-17 12:16:46.774 +05:30 [INF] End processing HTTP request after 2406.8032ms - 200
+2025-11-17 12:16:51.006 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 12:16:51.006 +05:30 [INF] Calling Hillebrand Gori API: v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:16:51.123 +05:30 [ERR] Error calling Hillebrand Gori API
+System.InvalidOperationException: An invalid request URI was provided. Either the request URI must be an absolute URI or BaseAddress must be set.
+   at System.Net.Http.HttpClient.PrepareRequestMessage(HttpRequestMessage request)
+   at System.Net.Http.HttpClient.SendAsync(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationToken cancellationToken)
+   at ShipmentManagementApi.Services.HillebrandGoriService.GetShipmentsAsync(ShipmentQueryParameters parameters) in C:\MyProject\ShipmentManagementApplication\backend\Services\HillebrandGoriService.cs:line 77
+2025-11-17 12:16:51.183 +05:30 [INF] Executing ObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 12:16:51.335 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 11232.32ms
+2025-11-17 12:16:51.336 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 12:16:51.337 +05:30 [INF] Response: 500
+2025-11-17 12:16:51.338 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10 - 500 199 application/json; charset=utf-8 11286.1683ms
+2025-11-17 12:20:30.727 +05:30 [INF] Starting web application
+2025-11-17 12:20:31.044 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/index.html - null null
+2025-11-17 12:20:31.107 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-17 12:20:31.109 +05:30 [INF] Hosting environment: Development
+2025-11-17 12:20:31.109 +05:30 [INF] Content root path: C:\MyProject\ShipmentManagementApplication\backend
+2025-11-17 12:20:31.402 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-17 12:20:31.445 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_vs/browserLink - null null
+2025-11-17 12:20:31.445 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/index.html - 200 null text/html;charset=utf-8 320.6207ms
+2025-11-17 12:20:31.450 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 48.0552ms
+2025-11-17 12:20:31.567 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_vs/browserLink - 200 null text/javascript; charset=UTF-8 122.7211ms
+2025-11-17 12:20:31.594 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - null null
+2025-11-17 12:20:31.605 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.4799ms
+2025-11-17 12:20:39.518 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10 - null null
+2025-11-17 12:20:39.526 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=10
+2025-11-17 12:20:39.533 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 12:20:39.558 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 12:20:43.078 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=10
+2025-11-17 12:20:45.629 +05:30 [INF] Requesting OAuth token from HillebrandGori API...
+2025-11-17 12:20:45.634 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 12:20:45.636 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 12:20:47.584 +05:30 [INF] Received HTTP response headers after 1946.2506ms - 200
+2025-11-17 12:20:47.585 +05:30 [INF] End processing HTTP request after 1953.6873ms - 200
+2025-11-17 12:20:49.212 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 12:20:49.213 +05:30 [INF] Calling Hillebrand Gori API: https://api.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:20:56.469 +05:30 [INF] Start processing HTTP request GET https://api.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:20:56.469 +05:30 [INF] Sending HTTP request GET https://api.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:20:57.909 +05:30 [INF] Received HTTP response headers after 1439.1917ms - 403
+2025-11-17 12:20:57.909 +05:30 [INF] End processing HTTP request after 1439.8794ms - 403
+2025-11-17 12:20:57.910 +05:30 [ERR] Hillebrand Gori API returned error: "Forbidden"
+2025-11-17 12:20:57.920 +05:30 [INF] Executing ObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 12:20:58.088 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 18526.6787ms
+2025-11-17 12:20:58.088 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 12:20:58.089 +05:30 [INF] Response: 500
+2025-11-17 12:20:58.091 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10 - 500 83 application/json; charset=utf-8 18571.9525ms
+2025-11-17 12:50:56.023 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10 - null null
+2025-11-17 12:50:56.026 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=10
+2025-11-17 12:50:56.026 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 12:50:56.029 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 12:50:58.954 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=10
+2025-11-17 12:51:02.634 +05:30 [INF] Requesting OAuth token from HillebrandGori API...
+2025-11-17 12:51:02.635 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 12:51:02.635 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 12:51:04.382 +05:30 [INF] Received HTTP response headers after 1746.6822ms - 200
+2025-11-17 12:51:04.382 +05:30 [INF] End processing HTTP request after 1747.5065ms - 200
+2025-11-17 12:51:07.014 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 12:51:07.014 +05:30 [INF] Calling Hillebrand Gori API: https://api.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:51:37.550 +05:30 [INF] Start processing HTTP request GET https://api.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:51:37.554 +05:30 [INF] Sending HTTP request GET https://api.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:51:38.620 +05:30 [INF] Received HTTP response headers after 1066.2029ms - 403
+2025-11-17 12:51:38.620 +05:30 [INF] End processing HTTP request after 1070.0809ms - 403
+2025-11-17 12:51:45.130 +05:30 [ERR] Hillebrand Gori API returned error: "Forbidden"
+2025-11-17 12:51:45.132 +05:30 [INF] Executing ObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 12:51:45.134 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 49104.5638ms
+2025-11-17 12:51:45.134 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 12:51:45.134 +05:30 [INF] Response: 500
+2025-11-17 12:51:45.134 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10 - 500 83 application/json; charset=utf-8 49111.8472ms
+2025-11-17 12:53:09.956 +05:30 [INF] Starting web application
+2025-11-17 12:53:10.246 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/index.html - null null
+2025-11-17 12:53:10.311 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-17 12:53:10.312 +05:30 [INF] Hosting environment: Development
+2025-11-17 12:53:10.313 +05:30 [INF] Content root path: C:\MyProject\ShipmentManagementApplication\backend
+2025-11-17 12:53:10.526 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-17 12:53:10.526 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_vs/browserLink - null null
+2025-11-17 12:53:10.527 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/index.html - 200 null text/html;charset=utf-8 289.4457ms
+2025-11-17 12:53:10.531 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 4.752ms
+2025-11-17 12:53:10.575 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_vs/browserLink - 200 null text/javascript; charset=UTF-8 48.5647ms
+2025-11-17 12:53:10.606 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - null null
+2025-11-17 12:53:10.614 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.4341ms
+2025-11-17 12:53:18.092 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10 - null null
+2025-11-17 12:53:18.101 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=10
+2025-11-17 12:53:18.107 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 12:53:18.127 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 12:53:24.470 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=10
+2025-11-17 12:53:26.828 +05:30 [INF] Requesting OAuth token from HillebrandGori API...
+2025-11-17 12:53:26.834 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 12:53:26.836 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 12:53:29.098 +05:30 [INF] Received HTTP response headers after 2259.9978ms - 200
+2025-11-17 12:53:29.098 +05:30 [INF] End processing HTTP request after 2267.9046ms - 200
+2025-11-17 12:53:38.029 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 12:53:38.030 +05:30 [INF] Calling Hillebrand Gori API: https://api.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:53:41.014 +05:30 [INF] Start processing HTTP request GET https://api.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:53:41.014 +05:30 [INF] Sending HTTP request GET https://api.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:53:42.460 +05:30 [INF] Received HTTP response headers after 1445.9769ms - 403
+2025-11-17 12:53:42.460 +05:30 [INF] End processing HTTP request after 1447.0337ms - 403
+2025-11-17 12:54:22.975 +05:30 [ERR] Hillebrand Gori API returned error: "Forbidden"
+2025-11-17 12:54:23.097 +05:30 [INF] Executing ObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 12:54:23.247 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 65115.6522ms
+2025-11-17 12:54:23.248 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 12:54:23.249 +05:30 [INF] Response: 500
+2025-11-17 12:54:23.250 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10 - 500 102 application/json; charset=utf-8 65157.1661ms
+2025-11-17 12:54:23.844 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/index.html - null null
+2025-11-17 12:54:23.870 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/index.html - 200 null text/html;charset=utf-8 26.8141ms
+2025-11-17 12:54:23.902 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_vs/browserLink - null null
+2025-11-17 12:54:23.919 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-17 12:54:23.920 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 1.4605ms
+2025-11-17 12:54:23.941 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_vs/browserLink - 200 null text/javascript; charset=UTF-8 38.9174ms
+2025-11-17 12:54:23.971 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - null null
+2025-11-17 12:54:23.976 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/favicon-32x32.png - null null
+2025-11-17 12:54:23.986 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.8482ms
+2025-11-17 12:54:23.992 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-11-17 12:54:23.992 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/favicon-32x32.png - 200 628 image/png 16.3407ms
+2025-11-17 12:54:30.053 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10 - null null
+2025-11-17 12:54:30.055 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=10
+2025-11-17 12:54:30.055 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 12:54:30.063 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 12:54:31.862 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=10
+2025-11-17 12:54:33.133 +05:30 [INF] Requesting OAuth token from HillebrandGori API...
+2025-11-17 12:54:33.134 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 12:54:33.134 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 12:54:34.909 +05:30 [INF] Received HTTP response headers after 1774.4926ms - 200
+2025-11-17 12:54:34.909 +05:30 [INF] End processing HTTP request after 1775.0895ms - 200
+2025-11-17 12:54:36.896 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 12:54:36.896 +05:30 [INF] Calling Hillebrand Gori API: https://api.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:54:37.999 +05:30 [INF] Start processing HTTP request GET https://api.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:54:37.999 +05:30 [INF] Sending HTTP request GET https://api.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 12:54:38.259 +05:30 [INF] Received HTTP response headers after 259.5605ms - 403
+2025-11-17 12:54:38.259 +05:30 [INF] End processing HTTP request after 260.5816ms - 403
+2025-11-17 12:54:38.260 +05:30 [ERR] Hillebrand Gori API returned error: "Forbidden"
+2025-11-17 12:54:38.261 +05:30 [INF] Executing ObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 12:54:38.263 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 8199.7955ms
+2025-11-17 12:54:38.263 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 12:54:38.263 +05:30 [INF] Response: 500
+2025-11-17 12:54:38.263 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10 - 500 102 application/json; charset=utf-8 8210.813ms
+2025-11-17 23:32:47.860 +05:30 [INF] Starting web application
+2025-11-17 23:32:48.117 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/index.html - null null
+2025-11-17 23:32:48.159 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-17 23:32:48.160 +05:30 [INF] Hosting environment: Development
+2025-11-17 23:32:48.160 +05:30 [INF] Content root path: C:\MyProject\ShipmentManagementApplication\backend
+2025-11-17 23:32:48.333 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-17 23:32:48.332 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/index.html - 200 null text/html;charset=utf-8 220.5122ms
+2025-11-17 23:32:48.345 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_vs/browserLink - null null
+2025-11-17 23:32:48.346 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 12.5623ms
+2025-11-17 23:32:48.375 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.4173ms
+2025-11-17 23:32:48.414 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - null null
+2025-11-17 23:32:48.422 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.854ms
+2025-11-17 23:34:58.241 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - null null
+2025-11-17 23:34:58.271 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:34:58.273 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=2
+2025-11-17 23:34:58.278 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:34:58.307 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:35:04.881 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=2
+2025-11-17 23:35:06.843 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:35:06.845 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:35:08.644 +05:30 [INF] Received HTTP response headers after 1797.7593ms - 200
+2025-11-17 23:35:08.645 +05:30 [INF] End processing HTTP request after 1804.7361ms - 200
+2025-11-17 23:35:13.854 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:35:13.855 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:35:16.498 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:35:16.498 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:35:17.957 +05:30 [INF] Received HTTP response headers after 1458.2357ms - 200
+2025-11-17 23:35:17.957 +05:30 [INF] End processing HTTP request after 1459.0407ms - 200
+2025-11-17 23:35:21.390 +05:30 [INF] Executing OkObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:35:21.517 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 23208.0146ms
+2025-11-17 23:35:21.518 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:35:21.518 +05:30 [INF] Response: 200
+2025-11-17 23:35:21.519 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - 200 178 application/json; charset=utf-8 23278.1047ms
+2025-11-17 23:35:27.319 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10&mainModality=Air - null null
+2025-11-17 23:35:27.320 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:35:27.320 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=10&mainModality=Air
+2025-11-17 23:35:27.321 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:35:27.321 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:35:29.441 +05:30 [INF] Getting shipments with parameters: MainModality=Air, Page=1, PageSize=10
+2025-11-17 23:35:31.187 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:35:31.188 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:35:32.345 +05:30 [INF] Received HTTP response headers after 1157.6889ms - 200
+2025-11-17 23:35:32.346 +05:30 [INF] End processing HTTP request after 1158.178ms - 200
+2025-11-17 23:36:42.750 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:36:52.005 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 23:36:54.218 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 23:36:54.218 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=10
+2025-11-17 23:36:55.800 +05:30 [INF] Received HTTP response headers after 1580.9436ms - 200
+2025-11-17 23:36:55.800 +05:30 [INF] End processing HTTP request after 1581.8319ms - 200
+2025-11-17 23:38:04.575 +05:30 [INF] Executing OkObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:38:04.577 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 157256.0514ms
+2025-11-17 23:38:04.577 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:38:04.578 +05:30 [INF] Response: 200
+2025-11-17 23:38:04.578 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=10&mainModality=Air - 200 178 application/json; charset=utf-8 157259.1934ms
+2025-11-17 23:39:50.022 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - null null
+2025-11-17 23:39:50.023 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:39:50.023 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=2
+2025-11-17 23:39:50.023 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:39:50.023 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:39:54.194 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=2
+2025-11-17 23:39:56.644 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:39:56.644 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:39:58.168 +05:30 [INF] Received HTTP response headers after 1524.1858ms - 200
+2025-11-17 23:39:58.169 +05:30 [INF] End processing HTTP request after 1524.6198ms - 200
+2025-11-17 23:40:01.624 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - null null
+2025-11-17 23:40:01.624 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:40:01.625 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:40:01.626 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:40:01.626 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=2
+2025-11-17 23:40:01.626 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:40:01.627 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:40:03.386 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:40:03.386 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:40:04.330 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=2
+2025-11-17 23:40:06.193 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:40:06.193 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:40:07.513 +05:30 [INF] Received HTTP response headers after 1320.0578ms - 200
+2025-11-17 23:40:07.513 +05:30 [INF] End processing HTTP request after 1320.6271ms - 200
+2025-11-17 23:40:08.428 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:40:08.428 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:43:10.858 +05:30 [INF] Starting web application
+2025-11-17 23:43:11.103 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/index.html - null null
+2025-11-17 23:43:11.148 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-17 23:43:11.150 +05:30 [INF] Hosting environment: Development
+2025-11-17 23:43:11.150 +05:30 [INF] Content root path: C:\MyProject\ShipmentManagementApplication\backend
+2025-11-17 23:43:11.325 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-17 23:43:11.325 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/index.html - 200 null text/html;charset=utf-8 227.875ms
+2025-11-17 23:43:11.335 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_vs/browserLink - null null
+2025-11-17 23:43:11.335 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 5.0882ms
+2025-11-17 23:43:11.372 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.8931ms
+2025-11-17 23:43:11.405 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - null null
+2025-11-17 23:43:11.412 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 7.6163ms
+2025-11-17 23:43:28.375 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - null null
+2025-11-17 23:43:28.381 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:43:28.383 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=2
+2025-11-17 23:43:28.388 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:43:28.410 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:43:32.676 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=2
+2025-11-17 23:43:34.063 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:43:34.064 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:43:35.850 +05:30 [INF] Received HTTP response headers after 1784.8684ms - 200
+2025-11-17 23:43:35.851 +05:30 [INF] End processing HTTP request after 1790.5442ms - 200
+2025-11-17 23:43:37.742 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:43:37.743 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:43:38.620 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:43:38.620 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:43:40.212 +05:30 [INF] Received HTTP response headers after 1591.8636ms - 200
+2025-11-17 23:43:40.212 +05:30 [INF] End processing HTTP request after 1592.4731ms - 200
+2025-11-17 23:43:40.224 +05:30 [INF] Executing OkObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:43:40.339 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 11924.9503ms
+2025-11-17 23:43:40.339 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:43:40.340 +05:30 [INF] Response: 200
+2025-11-17 23:43:40.341 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - 200 178 application/json; charset=utf-8 11965.3386ms
+2025-11-17 23:43:53.384 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - null null
+2025-11-17 23:43:53.386 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:43:53.386 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=2
+2025-11-17 23:43:53.386 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:43:53.386 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:43:55.225 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=2
+2025-11-17 23:43:56.725 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:43:56.725 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:43:57.911 +05:30 [INF] Received HTTP response headers after 1185.8304ms - 200
+2025-11-17 23:43:57.912 +05:30 [INF] End processing HTTP request after 1186.5664ms - 200
+2025-11-17 23:43:59.009 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:43:59.010 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:44:02.129 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:44:02.129 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:44:02.864 +05:30 [INF] Received HTTP response headers after 734.7312ms - 200
+2025-11-17 23:44:02.864 +05:30 [INF] End processing HTTP request after 735.3609ms - 200
+2025-11-17 23:49:24.691 +05:30 [INF] Starting web application
+2025-11-17 23:49:24.906 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/index.html - null null
+2025-11-17 23:49:24.949 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-17 23:49:24.950 +05:30 [INF] Hosting environment: Development
+2025-11-17 23:49:24.950 +05:30 [INF] Content root path: C:\MyProject\ShipmentManagementApplication\backend
+2025-11-17 23:49:25.100 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_vs/browserLink - null null
+2025-11-17 23:49:25.100 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-17 23:49:25.101 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/index.html - 200 null text/html;charset=utf-8 201.8664ms
+2025-11-17 23:49:25.103 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 6.1354ms
+2025-11-17 23:49:25.132 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_vs/browserLink - 200 null text/javascript; charset=UTF-8 31.3298ms
+2025-11-17 23:49:25.157 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - null null
+2025-11-17 23:49:25.163 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.7229ms
+2025-11-17 23:49:43.114 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - null null
+2025-11-17 23:49:43.120 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:49:43.122 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=2
+2025-11-17 23:49:43.125 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:49:43.143 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:49:47.957 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=2
+2025-11-17 23:49:50.049 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:49:50.050 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:49:51.828 +05:30 [INF] Received HTTP response headers after 1776.3946ms - 200
+2025-11-17 23:49:51.828 +05:30 [INF] End processing HTTP request after 1781.1387ms - 200
+2025-11-17 23:49:54.738 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:49:54.739 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:49:56.375 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:49:56.375 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:49:57.972 +05:30 [INF] Received HTTP response headers after 1596.6177ms - 200
+2025-11-17 23:49:57.972 +05:30 [INF] End processing HTTP request after 1597.1596ms - 200
+2025-11-17 23:49:57.983 +05:30 [INF] Executing OkObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:49:58.082 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 14937.557ms
+2025-11-17 23:49:58.083 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:49:58.083 +05:30 [INF] Response: 200
+2025-11-17 23:49:58.084 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - 200 178 application/json; charset=utf-8 14969.9698ms
+2025-11-17 23:54:27.263 +05:30 [INF] Starting web application
+2025-11-17 23:54:27.513 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/index.html - null null
+2025-11-17 23:54:27.562 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-17 23:54:27.574 +05:30 [INF] Hosting environment: Development
+2025-11-17 23:54:27.574 +05:30 [INF] Content root path: C:\MyProject\ShipmentManagementApplication\backend
+2025-11-17 23:54:27.757 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - null null
+2025-11-17 23:54:27.755 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/index.html - 200 null text/html;charset=utf-8 249.5627ms
+2025-11-17 23:54:27.761 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/_vs/browserLink - null null
+2025-11-17 23:54:27.761 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 4.5031ms
+2025-11-17 23:54:27.809 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/_vs/browserLink - 200 null text/javascript; charset=UTF-8 48.021ms
+2025-11-17 23:54:27.842 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - null null
+2025-11-17 23:54:27.850 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.9522ms
+2025-11-17 23:54:41.305 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - null null
+2025-11-17 23:54:41.312 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:54:41.315 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=2
+2025-11-17 23:54:41.320 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:54:41.340 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:54:43.383 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=2
+2025-11-17 23:54:45.093 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:54:45.095 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:54:46.637 +05:30 [INF] Received HTTP response headers after 1540.2534ms - 200
+2025-11-17 23:54:46.637 +05:30 [INF] End processing HTTP request after 1547.2397ms - 200
+2025-11-17 23:54:50.261 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:54:50.263 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:54:52.299 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:54:52.300 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:54:54.217 +05:30 [INF] Received HTTP response headers after 1917.3165ms - 200
+2025-11-17 23:54:54.217 +05:30 [INF] End processing HTTP request after 1918.1719ms - 200
+2025-11-17 23:55:12.181 +05:30 [INF] Executing OkObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:55:12.322 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 30979.5643ms
+2025-11-17 23:55:12.322 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:55:12.323 +05:30 [INF] Response: 200
+2025-11-17 23:55:12.325 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - 200 672 application/json; charset=utf-8 31020.0471ms
+2025-11-17 23:55:20.864 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=2&pageSize=2 - null null
+2025-11-17 23:55:20.867 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:55:20.867 +05:30 [INF] Request: GET /api/Shipments ?page=2&pageSize=2
+2025-11-17 23:55:20.867 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:55:20.868 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:55:23.058 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=2, PageSize=2
+2025-11-17 23:55:25.038 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:55:25.039 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:55:26.609 +05:30 [INF] Received HTTP response headers after 1570.0918ms - 200
+2025-11-17 23:55:26.609 +05:30 [INF] End processing HTTP request after 1570.9208ms - 200
+2025-11-17 23:55:28.102 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:55:28.102 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=2&pageSize=2
+2025-11-17 23:55:29.904 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=2&pageSize=2
+2025-11-17 23:55:29.904 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=2&pageSize=2
+2025-11-17 23:55:30.962 +05:30 [INF] Received HTTP response headers after 1057.6235ms - 200
+2025-11-17 23:55:30.963 +05:30 [INF] End processing HTTP request after 1058.7053ms - 200
+2025-11-17 23:55:30.964 +05:30 [INF] Executing OkObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:55:30.965 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 10097.2301ms
+2025-11-17 23:55:30.965 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:55:30.965 +05:30 [INF] Response: 200
+2025-11-17 23:55:30.966 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=2&pageSize=2 - 200 667 application/json; charset=utf-8 10101.5993ms
+2025-11-17 23:55:51.038 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2&mainModality=air - null null
+2025-11-17 23:55:51.039 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:55:51.040 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=2&mainModality=air
+2025-11-17 23:55:51.040 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:55:51.040 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:55:56.767 +05:30 [INF] Getting shipments with parameters: MainModality=air, Page=1, PageSize=2
+2025-11-17 23:55:56.768 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:55:56.768 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:55:58.052 +05:30 [INF] Received HTTP response headers after 1283.5828ms - 200
+2025-11-17 23:55:58.052 +05:30 [INF] End processing HTTP request after 1284.1069ms - 200
+2025-11-17 23:55:58.052 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:55:58.052 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:55:58.052 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:55:58.052 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:55:59.030 +05:30 [INF] Received HTTP response headers after 977.6376ms - 200
+2025-11-17 23:55:59.030 +05:30 [INF] End processing HTTP request after 978.088ms - 200
+2025-11-17 23:55:59.031 +05:30 [INF] Executing OkObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:55:59.033 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 7992.0791ms
+2025-11-17 23:55:59.033 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:55:59.033 +05:30 [INF] Response: 200
+2025-11-17 23:55:59.033 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2&mainModality=air - 200 672 application/json; charset=utf-8 7995.2178ms
+2025-11-17 23:56:02.730 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2&mainModality=rail - null null
+2025-11-17 23:56:02.731 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:56:02.731 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=2&mainModality=rail
+2025-11-17 23:56:02.731 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:56:02.731 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:56:02.731 +05:30 [INF] Getting shipments with parameters: MainModality=rail, Page=1, PageSize=2
+2025-11-17 23:56:02.732 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:56:02.732 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:56:03.477 +05:30 [INF] Received HTTP response headers after 745.4326ms - 200
+2025-11-17 23:56:03.477 +05:30 [INF] End processing HTTP request after 745.7827ms - 200
+2025-11-17 23:56:03.478 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:56:03.478 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:56:03.478 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:56:03.478 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:56:04.220 +05:30 [INF] Received HTTP response headers after 741.8651ms - 200
+2025-11-17 23:56:04.220 +05:30 [INF] End processing HTTP request after 742.1691ms - 200
+2025-11-17 23:56:04.221 +05:30 [INF] Executing OkObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:56:04.222 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 1491.0635ms
+2025-11-17 23:56:04.222 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:56:04.222 +05:30 [INF] Response: 200
+2025-11-17 23:56:04.222 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2&mainModality=rail - 200 672 application/json; charset=utf-8 1492.8556ms
+2025-11-17 23:56:08.719 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2&mainModality=truck - null null
+2025-11-17 23:56:08.720 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:56:08.720 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=2&mainModality=truck
+2025-11-17 23:56:08.720 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:56:08.720 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:56:08.721 +05:30 [INF] Getting shipments with parameters: MainModality=truck, Page=1, PageSize=2
+2025-11-17 23:56:08.721 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:56:08.721 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:56:10.041 +05:30 [INF] Received HTTP response headers after 1319.2248ms - 200
+2025-11-17 23:56:10.041 +05:30 [INF] End processing HTTP request after 1319.6223ms - 200
+2025-11-17 23:56:10.041 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:56:10.042 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:56:10.042 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:56:10.042 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:56:11.025 +05:30 [INF] Received HTTP response headers after 982.8672ms - 200
+2025-11-17 23:56:11.025 +05:30 [INF] End processing HTTP request after 983.2211ms - 200
+2025-11-17 23:56:11.026 +05:30 [INF] Executing OkObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:56:11.027 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 2306.8053ms
+2025-11-17 23:56:11.027 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:56:11.027 +05:30 [INF] Response: 200
+2025-11-17 23:56:11.028 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2&mainModality=truck - 200 672 application/json; charset=utf-8 2308.3993ms
+2025-11-17 23:56:22.160 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=2&pageSize=2&mainModality=truck - null null
+2025-11-17 23:56:22.161 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:56:22.161 +05:30 [INF] Request: GET /api/Shipments ?page=2&pageSize=2&mainModality=truck
+2025-11-17 23:56:22.161 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:56:22.161 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:56:22.161 +05:30 [INF] Getting shipments with parameters: MainModality=truck, Page=2, PageSize=2
+2025-11-17 23:56:22.162 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:56:22.162 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:56:23.233 +05:30 [INF] Received HTTP response headers after 1071.0087ms - 200
+2025-11-17 23:56:23.233 +05:30 [INF] End processing HTTP request after 1071.2864ms - 200
+2025-11-17 23:56:23.233 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:56:23.233 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=2&pageSize=2
+2025-11-17 23:56:23.233 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=2&pageSize=2
+2025-11-17 23:56:23.233 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=2&pageSize=2
+2025-11-17 23:56:23.905 +05:30 [INF] Received HTTP response headers after 671.491ms - 200
+2025-11-17 23:56:23.905 +05:30 [INF] End processing HTTP request after 671.875ms - 200
+2025-11-17 23:56:23.906 +05:30 [INF] Executing OkObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:56:23.907 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 1745.8021ms
+2025-11-17 23:56:23.907 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:56:23.907 +05:30 [INF] Response: 200
+2025-11-17 23:56:23.907 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=2&pageSize=2&mainModality=truck - 200 667 application/json; charset=utf-8 1747.3693ms
+2025-11-17 23:56:25.075 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=3&pageSize=2&mainModality=truck - null null
+2025-11-17 23:56:25.076 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:56:25.076 +05:30 [INF] Request: GET /api/Shipments ?page=3&pageSize=2&mainModality=truck
+2025-11-17 23:56:25.076 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:56:25.076 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:56:25.077 +05:30 [INF] Getting shipments with parameters: MainModality=truck, Page=3, PageSize=2
+2025-11-17 23:56:25.077 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:56:25.077 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:56:25.656 +05:30 [INF] Received HTTP response headers after 579.3737ms - 200
+2025-11-17 23:56:25.656 +05:30 [INF] End processing HTTP request after 579.6129ms - 200
+2025-11-17 23:56:25.657 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:56:25.657 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=3&pageSize=2
+2025-11-17 23:56:25.657 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=3&pageSize=2
+2025-11-17 23:56:25.657 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=3&pageSize=2
+2025-11-17 23:56:26.222 +05:30 [INF] Received HTTP response headers after 564.5531ms - 200
+2025-11-17 23:56:26.222 +05:30 [INF] End processing HTTP request after 564.9194ms - 200
+2025-11-17 23:56:26.222 +05:30 [INF] Executing OkObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:56:26.224 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 1147.3328ms
+2025-11-17 23:56:26.224 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:56:26.224 +05:30 [INF] Response: 200
+2025-11-17 23:56:26.225 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=3&pageSize=2&mainModality=truck - 200 422 application/json; charset=utf-8 1149.0715ms
+2025-11-17 23:58:53.356 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments/14212074 - null null
+2025-11-17 23:58:53.357 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:58:53.357 +05:30 [INF] Request: GET /api/Shipments/14212074 
+2025-11-17 23:58:53.357 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipment (ShipmentManagementApi)'
+2025-11-17 23:58:53.362 +05:30 [INF] Route matched with {action = "GetShipment", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.Shipment]]] GetShipment(System.String) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:58:53.381 +05:30 [INF] Getting shipment details for ID: 14212074
+2025-11-17 23:58:53.382 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:58:53.382 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:58:55.116 +05:30 [INF] Received HTTP response headers after 1734.899ms - 200
+2025-11-17 23:58:55.117 +05:30 [INF] End processing HTTP request after 1735.1418ms - 200
+2025-11-17 23:58:55.117 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:58:55.117 +05:30 [INF] Calling Hillebrand Gori API for shipment: 14212074
+2025-11-17 23:58:55.117 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments/14212074
+2025-11-17 23:58:55.117 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments/14212074
+2025-11-17 23:59:08.869 +05:30 [INF] Received HTTP response headers after 13751.2506ms - 401
+2025-11-17 23:59:08.869 +05:30 [INF] End processing HTTP request after 13751.5142ms - 401
+2025-11-17 23:59:08.869 +05:30 [ERR] Hillebrand Gori API returned error: "Unauthorized"
+2025-11-17 23:59:08.873 +05:30 [INF] Executing ObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.Shipment, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:59:08.876 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipment (ShipmentManagementApi) in 15513.1241ms
+2025-11-17 23:59:08.876 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipment (ShipmentManagementApi)'
+2025-11-17 23:59:08.876 +05:30 [INF] Response: 500
+2025-11-17 23:59:08.876 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments/14212074 - 500 86 application/json; charset=utf-8 15520.2439ms
+2025-11-17 23:59:11.629 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments/14212074 - null null
+2025-11-17 23:59:11.630 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:59:11.630 +05:30 [INF] Request: GET /api/Shipments/14212074 
+2025-11-17 23:59:11.630 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipment (ShipmentManagementApi)'
+2025-11-17 23:59:11.630 +05:30 [INF] Route matched with {action = "GetShipment", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.Shipment]]] GetShipment(System.String) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:59:11.631 +05:30 [INF] Getting shipment details for ID: 14212074
+2025-11-17 23:59:11.631 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:59:11.632 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:59:13.109 +05:30 [INF] Received HTTP response headers after 1477.8415ms - 200
+2025-11-17 23:59:13.110 +05:30 [INF] End processing HTTP request after 1478.1134ms - 200
+2025-11-17 23:59:13.110 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:59:13.110 +05:30 [INF] Calling Hillebrand Gori API for shipment: 14212074
+2025-11-17 23:59:13.110 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments/14212074
+2025-11-17 23:59:13.110 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments/14212074
+2025-11-17 23:59:16.305 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - null null
+2025-11-17 23:59:16.306 +05:30 [INF] CORS policy execution successful.
+2025-11-17 23:59:16.306 +05:30 [INF] Request: GET /api/Shipments ?page=1&pageSize=2
+2025-11-17 23:59:16.306 +05:30 [INF] Executing endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:59:16.306 +05:30 [INF] Route matched with {action = "GetShipments", controller = "Shipments"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[ShipmentManagementApi.Models.ApiResponse`1[ShipmentManagementApi.Models.ShipmentListResponse]]] GetShipments(System.String, Int32, Int32, System.String[], System.String[], System.Nullable`1[System.Boolean], System.Nullable`1[System.Int64]) on controller ShipmentManagementApi.Controllers.ShipmentsController (ShipmentManagementApi).
+2025-11-17 23:59:16.307 +05:30 [INF] Getting shipments with parameters: MainModality=null, Page=1, PageSize=2
+2025-11-17 23:59:16.307 +05:30 [INF] Start processing HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:59:16.307 +05:30 [INF] Sending HTTP request POST https://test-login.hillebrand.com/oauth2/aus4q9x476KB2V8ej0x7/v1/token
+2025-11-17 23:59:17.076 +05:30 [INF] Received HTTP response headers after 769.1892ms - 200
+2025-11-17 23:59:17.076 +05:30 [INF] End processing HTTP request after 769.4165ms - 200
+2025-11-17 23:59:17.077 +05:30 [INF] Successfully obtained OAuth token, expires in 3600 seconds
+2025-11-17 23:59:17.077 +05:30 [INF] Calling Hillebrand Gori API: https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:59:17.077 +05:30 [INF] Start processing HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:59:17.077 +05:30 [INF] Sending HTTP request GET https://api-ifte.hillebrandgori.com/v6/shipments?pageNumber=1&pageSize=2
+2025-11-17 23:59:18.386 +05:30 [INF] Received HTTP response headers after 1308.6083ms - 200
+2025-11-17 23:59:18.386 +05:30 [INF] End processing HTTP request after 1308.8431ms - 200
+2025-11-17 23:59:18.386 +05:30 [INF] Executing OkObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.ShipmentListResponse, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:59:18.387 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi) in 2080.4327ms
+2025-11-17 23:59:18.387 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipments (ShipmentManagementApi)'
+2025-11-17 23:59:18.387 +05:30 [INF] Response: 200
+2025-11-17 23:59:18.387 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments?page=1&pageSize=2 - 200 672 application/json; charset=utf-8 2082.1157ms
+2025-11-17 23:59:26.065 +05:30 [INF] Received HTTP response headers after 12955.0788ms - 401
+2025-11-17 23:59:26.065 +05:30 [INF] End processing HTTP request after 12955.3541ms - 401
+2025-11-17 23:59:26.066 +05:30 [ERR] Hillebrand Gori API returned error: "Unauthorized"
+2025-11-17 23:59:26.066 +05:30 [INF] Executing ObjectResult, writing value of type 'ShipmentManagementApi.Models.ApiResponse`1[[ShipmentManagementApi.Models.Shipment, ShipmentManagementApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-17 23:59:26.067 +05:30 [INF] Executed action ShipmentManagementApi.Controllers.ShipmentsController.GetShipment (ShipmentManagementApi) in 14436.3353ms
+2025-11-17 23:59:26.067 +05:30 [INF] Executed endpoint 'ShipmentManagementApi.Controllers.ShipmentsController.GetShipment (ShipmentManagementApi)'
+2025-11-17 23:59:26.067 +05:30 [INF] Response: 500
+2025-11-17 23:59:26.067 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44394/api/Shipments/14212074 - 500 86 application/json; charset=utf-8 14438.1124ms
